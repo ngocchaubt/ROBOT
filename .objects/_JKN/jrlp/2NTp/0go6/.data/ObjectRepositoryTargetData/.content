@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EGtmk5cM8UWn8TeYKTtxPQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="6810895c-f5f7-4452-8fda-600080008a0a" CvTextArea="1344, 381, 171, 19" CvTextArgument="Convert to Invoice" CvType="Text" DesignTimeRectangle="1303, 370, 223, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname=' Convert to Invoice ' tag='BUTTON' type='button' /&gt;" Guid="0a3a4e36-13ae-41d5-8948-ba83e0e07b15" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SO-00004 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6810895c-f5f7-4452-8fda-600080008a0a" CvTextArea="1344, 381, 171, 19" CvTextArgument="Convert to Invoice" CvType="Text" DesignTimeRectangle="1346, 376, 169, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Convert to Invoice' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Convert to Invoice' /&gt;" Guid="d0323aed-1c1b-436b-8ee4-9414b747e9fd" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2f5573d76f5a7089b7d5374e70c549bd.png" xmlns="">0-p7G95GBH0CIMTUB5GdHNQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

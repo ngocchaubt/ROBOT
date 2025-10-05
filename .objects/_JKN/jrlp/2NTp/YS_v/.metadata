@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SHP-00005",
+  "Type": "Element",
+  "Id": "YS_v1CR4VEGVhXRkeAvMIg",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/YS_v1CR4VEGVhXRkeAvMIg",
+  "ParentRef": "IPm4MEaXxEK49U7Kl_c6oQ/2NTpP9EAy0-pjl9-RpB9Og",
+  "Created": "2025-10-05T04:13:45.1185508Z",
+  "Updated": "2025-10-05T04:13:45.1185508Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

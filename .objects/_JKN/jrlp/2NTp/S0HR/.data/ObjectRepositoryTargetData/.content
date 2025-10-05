@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P9IPPXAfMUOplhIT9kWW-g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="30f53aeb-b61e-4de7-b54f-6aabf69d78cd" CvTextArea="1539, 522, 82, 24" CvTextArgument="Package" CvType="Text" DesignTimeRectangle="1527, 506, 164, 52" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="3d463ad3-40d8-417f-ac5c-a0d9774511e7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SO-73103200000001 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7714942d9e4a60b6f0644a5cecf2b4ce.png" xmlns="">0kLpUjqq5PEegHTnETNfK7A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

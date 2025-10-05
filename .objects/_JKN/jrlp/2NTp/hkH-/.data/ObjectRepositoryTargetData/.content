@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wDqBzC7xtES6GEqKZo3tmQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" DesignTimeRectangle="540, 1000, 253, 52" ElementType="Button" FullSelectorArgument="&lt;webctrl id='ember1748' tag='BUTTON' /&gt;" Guid="949e2cf0-9527-4e33-9d9d-2ee5c0a405b0" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2927dc2761ebb6f0957474c975fe3e13.png" xmlns="">0DXBoTTsRDkyf9t6uOoAZzQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

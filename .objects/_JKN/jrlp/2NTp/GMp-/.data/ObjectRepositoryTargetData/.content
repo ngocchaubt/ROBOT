@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="RnUYSywcpkmbhIPdS298ug" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="69ce984c-a408-448e-a208-e4d14da51a8a" CvTextArea="1344, 459, 171, 19" CvTextArgument="Convert to Invoice" CvType="Text" DesignTimeRectangle="1303, 448, 223, 43" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname=' Convert to Invoice ' tag='BUTTON' type='button' class='details-menu-item nav-link text-center over-flow  ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Convert to Invoice' /&gt;" Guid="314beeab-ae19-44d9-bd70-799656e6099f" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='SO-73103200000001 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="69ce984c-a408-448e-a208-e4d14da51a8a" CvTextArea="1344, 459, 171, 19" CvTextArgument="Convert to Invoice" CvType="Text" DesignTimeRectangle="1346, 454, 169, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Convert to Invoice' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Convert to Invoice' /&gt;" Guid="4e1002df-ba8d-4c2a-b732-85661e5afff3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="09fcc628ef6b874400a50f25a1a160f6.png" xmlns="">0tmCSmquUeUit2R-P3zrHXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

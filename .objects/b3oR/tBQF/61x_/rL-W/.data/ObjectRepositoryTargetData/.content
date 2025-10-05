@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yPJSAp3Rmk6pKBM_gfb9ZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="df405163-456c-4431-a01a-d90835a8e618" CvTextArea="1035, 381, 43, 22" CvTextArgument="Ship" CvType="Text" DesignTimeRectangle="994, 370, 127, 43" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Ship ' tag='BUTTON' type='button' class='dropdown-toggle no-caret  details-menu-item nav-link over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ship' /&gt;" Guid="2b02d749-44e2-49f3-93e9-f4ef9784f6f1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="df405163-456c-4431-a01a-d90835a8e618" CvElementArea="992, 368, 131, 46" CvType="InputBox" DesignTimeRectangle="1037, 376, 41, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='text-truncate' tag='SPAN' type='' aaname='Ship' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Ship' /&gt;" Guid="ae55f721-693f-4f5a-9489-e09e4a55c6ce" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2633a135324ddcbf59f99a6c55415d3e.png" xmlns="">0dfFQ8Nru70SY-znViPW6ag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

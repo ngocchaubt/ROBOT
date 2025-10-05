@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kpe6v4kbhkG5mDKJG71hKA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="790de60f-4a3f-4502-82c9-4e7e4684724c" CvElementArea="900, 1067, 82, 53" CvTextArea="917, 1082, 48, 19" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="900, 1067, 82, 52" ElementType="Button" Guid="8324accb-4170-48b9-bb37-e8f60e5cd419" ScopeSelectorArgument="&lt;html app='chrome.exe' title='New Package | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="790de60f-4a3f-4502-82c9-4e7e4684724c" CvTextArea="950, 297, 215, 36" CvTextArgument="New Package" CvType="Text" DesignTimeRectangle="911, 294, 254, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='float-start' tag='H3' type='' aaname=' New Package' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New Package' /&gt;" Guid="cacb1769-5095-46da-b78c-d3a6e189c436" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="86c530593d8a5116421b983757fcf861.png" xmlns="">0H7-tg9Q6kky4JDa_rZPZDw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

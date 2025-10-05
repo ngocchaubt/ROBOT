@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Shipment Order# SHP-000…",
+  "Type": "Element",
+  "Id": "pfLpbw57Qk--h2GPLCTuCQ",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/pfLpbw57Qk--h2GPLCTuCQ",
+  "ParentRef": "IPm4MEaXxEK49U7Kl_c6oQ/kXUvqipbdk662Obgl3gWvQ",
+  "Created": "2025-10-04T08:05:21.8135034Z",
+  "Updated": "2025-10-04T08:05:21.8135034Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

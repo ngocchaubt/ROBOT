@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_lQFnCk3SkOfiK9RPv5bzA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="4129911e-400c-447c-96f4-b091ee407a32" CvTextArea="585, 1016, 193, 18" CvTextArgument="Save and Send Later" CvType="Text" DesignTimeRectangle="540, 1000, 253, 52" ElementType="Button" Guid="01f0bbff-687a-45e5-90f8-4a8b0c3c0f02" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4129911e-400c-447c-96f4-b091ee407a32" CvTextArea="426, 297, 192, 30" CvTextArgument="New Invoice" CvType="Text" DesignTimeRectangle="371, 294, 262, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='scroll-container' tag='H3' type='' class='pe-3' aaname='  New Invoice ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New Invoice' /&gt;" Guid="daf8ef2b-6de8-49a2-bb39-15c53777d86f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="48a9230ab7502b9bc382966d0d822d66.png" xmlns="">0bn3SkwMYG0SvmpY8F2dWSg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "InvoiceExtract - File Explorer",
+  "Type": "App",
+  "Id": "b3oRKZUJbk-mKoYE0SWIFg",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/b3oRKZUJbk-mKoYE0SWIFg",
+  "Created": "2025-10-04T10:47:26.3258507Z",
+  "Updated": "2025-10-04T10:47:26.3258507Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

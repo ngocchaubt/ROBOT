@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xjYTQxIMNkWpNtAUBe-XGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="30f53aeb-b61e-4de7-b54f-6aabf69d78cd" CvElementArea="1540, 447, 151, 46" CvType="InputBox" DesignTimeRectangle="1585, 454, 62, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Create' class='text-truncate' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Create' /&gt;" Guid="8bf00d0f-680c-4305-9469-375ee0b9fd9e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SO-73103200000001 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1542, 448, 148, 43" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Create ' tag='BUTTON' type='button' class='dropdown-toggle no-caret  details-menu-item nav-link over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Create' /&gt;" Guid="e250db1b-9abb-4905-86e3-29a09dec4a5b" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="068f3587369abd2ec8885e57a13be5a8.png" xmlns="">0ubn17BcyRUeMjxQoJcp6Pg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

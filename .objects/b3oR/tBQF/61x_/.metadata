@@ -1,0 +1,13 @@
+﻿{
+  "Name": "InvoiceExtract - File Explorer",
+  "Type": "Screen",
+  "Id": "61x_UMWsj0qdWTzFbJzpiQ",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/61x_UMWsj0qdWTzFbJzpiQ",
+  "ParentRef": "IPm4MEaXxEK49U7Kl_c6oQ/tBQFIgJoX0i56bQIileaQg",
+  "Created": "2025-10-04T10:47:26.3517311Z",
+  "Updated": "2025-10-04T10:47:26.3517311Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

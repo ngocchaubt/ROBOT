@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9Qj-0NJleUyLClNcjeAvxg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="471e0944-3e17-40e5-b4de-0274f499c589" CvElementArea="1038, 816, 102, 53" CvTextArea="1056, 833, 66, 18" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="1043, 818, 95, 48" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='ember622' tag='A' type='' class='ember-view btn btn-secondary' aaname='Cancel' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Cancel' /&gt;" Guid="28845c2d-a023-4079-af93-b445a297d504" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="471e0944-3e17-40e5-b4de-0274f499c589" CvElementArea="552, 297, 28, 28" CvType="ArrowButton" DesignTimeRectangle="560, 306, 15, 10" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button&amp;gt;svg&amp;gt;path' parentid='Layer_1' tag='path' /&gt;" Guid="b33417d8-f2ce-4d2b-ab1c-6cf4089f1691" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8c593d47828fcb9445c4d3c9b69a9664.png" xmlns="">0ElmWe6wawEiTXHWXapRlOg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

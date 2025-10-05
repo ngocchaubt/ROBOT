@@ -1,0 +1,12 @@
+﻿{
+  "Name": "InvoiceExtract - UiPath Studio",
+  "Type": "App",
+  "Id": "5Itl-T9MRUOArfT5Lp9ogw",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/5Itl-T9MRUOArfT5Lp9ogw",
+  "Created": "2025-10-04T07:45:24.8718494Z",
+  "Updated": "2025-10-04T07:45:24.8718494Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

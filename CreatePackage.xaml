@@ -1,0 +1,537 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="CreatePackage" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="CreatePackage_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="CreatePackage" sap:VirtualizedContainerService.HintSize="626.6666666666666,6533.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[GlobalVariablesNamespace.GlobalVariables.dt_DetailOut]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="581.3333333333334,120" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="Detail" WorkbookPath="RPA_Project.xlsx" />
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="explorer.exe" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="581.3333333333334,6390.666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="547.3333333333334,6148.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="varPackageDate" />
+              <Variable x:TypeArguments="x:String" Name="varPackageID" />
+              <Variable x:TypeArguments="x:String" Name="varInvoiceDate" />
+              <Variable x:TypeArguments="x:String" Name="varInvoiceID" />
+              <Variable x:TypeArguments="x:String" Name="varShipmentID" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:MaximizeWindow Window="{x:Null}" DisplayName="Maximize Window" sap:VirtualizedContainerService.HintSize="513.3333333333334,57.333333333333336" sap2010:WorkflowViewState.IdRef="MaximizeWindow_1" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Create'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="30f53aeb-b61e-4de7-b54f-6aabf69d78cd" ContentHash="xjYTQxIMNkWpNtAUBe-XGw" CvElementArea="1540, 447, 151, 46" CvType="InputBox" DesignTimeRectangle="1585, 454, 62, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Create' class='text-truncate' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Create' /&gt;" Guid="8bf00d0f-680c-4305-9469-375ee0b9fd9e" InformativeScreenshot="068f3587369abd2ec8885e57a13be5a8.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/gI7RfSFDsEqvY61D-mCUKw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SO-73103200000001 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="1542, 448, 148, 43" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Create ' tag='BUTTON' type='button' class='dropdown-toggle no-caret  details-menu-item nav-link over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Create' /&gt;" Guid="e250db1b-9abb-4905-86e3-29a09dec4a5b" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Package'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="30f53aeb-b61e-4de7-b54f-6aabf69d78cd" ContentHash="P9IPPXAfMUOplhIT9kWW-g" CvTextArea="1539, 522, 82, 24" CvTextArgument="Package" CvType="Text" DesignTimeRectangle="1527, 506, 164, 52" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="3d463ad3-40d8-417f-ac5c-a0d9774511e7" InformativeScreenshot="7714942d9e4a60b6f0644a5cecf2b4ce.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/S0HRnRR5h06CgkFG1ldDzg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SO-73103200000001 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_27" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="3a4cc6f5-9985-42a5-9482-b31f6b44a307" ContentHash="NKjQT6GJyUmBTGTzYh_ANg" CvElementArea="900, 1067, 82, 53" CvTextArea="917, 1082, 48, 19" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="904, 1069, 76, 48" ElementType="Button" Guid="eeb1f636-f39e-4bc2-90d6-80f852e292ed" InformativeScreenshot="17e98bee7a8b031a114ba5370d8458c5.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/7Z5KCut5mkuWC_We7KHXtg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='New Package | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="3a4cc6f5-9985-42a5-9482-b31f6b44a307" CvTextArea="950, 297, 215, 36" CvTextArgument="New Package" CvType="Text" DesignTimeRectangle="911, 294, 254, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='float-start' tag='H3' type='' aaname=' New Package' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New Package' /&gt;" Guid="89440d0a-c2ae-4f47-9f8f-f74e5ac0e0ee" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NGetText DisplayName="Get Text 'Package#'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,191.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" TextString="[varPackageID]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="4a886214-3033-4349-ab95-dcf56c53a6dc" ContentHash="Ev0xhrsXx0uH9-5eXex20A" CvType="AnyWordGroup" DesignTimeRectangle="1020, 899, 127, 35" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' tag='TABLE' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' type='' tag='DIV' class='pcs-label' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="5b4595c3-2ba5-4b7a-b913-393187464f5a" InformativeScreenshot="5a799ffda5116e4fcea99fd875979f7e.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/dQUxpK-BHkenPhkLvVJ2GA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="4a886214-3033-4349-ab95-dcf56c53a6dc" CvTextArea="1019, 870, 108, 27" CvTextArgument="Package#" CvType="Text" DesignTimeRectangle="1020, 866, 105, 30" FuzzySelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' tag='TABLE' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' type='' tag='B' class='' aaname='Package#' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Package#' /&gt;" Guid="2a007701-7d8e-4921-83a7-cff55c052492" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <uix:NGetText DisplayName="Get Text 'Package Date'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,191.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" TextString="[varPackageDate]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="4a886214-3033-4349-ab95-dcf56c53a6dc" ContentHash="KhNuhhDeCEG9yjZHpuWYCw" CvType="AnyWordGroup" DesignTimeRectangle="1303, 916, 127, 36" ElementType="Text" FullSelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' /&gt;&lt;webctrl css-selector='div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;table' shadowhostid='template-html-shadow-host' tag='TABLE' /&gt;&lt;webctrl id='tmp_due_date' shadowhostid='template-html-shadow-host' tableRow='1' tag='DIV' /&gt;" Guid="ce92237c-2ed6-4fb7-95c5-146ba63a8eb5" InformativeScreenshot="4762c492a42c1402f1dde3ef74cd4a22.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/J9GLHWKWR02mdeynnIDQXw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="1303, 848, 91, 65" FuzzySelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' tag='TABLE' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' type='' class='' tag='B' aaname='Package Date' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Package Date' /&gt;" Guid="f2deaf3e-ce6f-4fde-9107-8e1d92c29e08" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="513.3333333333334,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;PackageID: &quot; + varPackageID+ vbNewLine +&#xD;&#xA;&quot;PackageDate: &quot; + varPackageDate]" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Ship(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_28" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="fdb41c6c-2e01-49a6-a52f-dfe29e5afb86" ContentHash="6o0alw9xrkmjXfODUUviDw" CvTextArea="1035, 381, 43, 22" CvTextArgument="Ship" CvType="Text" DesignTimeRectangle="994, 370, 127, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Ship ' tag='BUTTON' type='button' /&gt;" Guid="71f1e724-e1f5-42a2-8972-ee3d10a8b8a4" InformativeScreenshot="ac39231fcad40ed767ddc14a145b6a24.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/eHGKVV57q0GSYaFe3WNyag" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="fdb41c6c-2e01-49a6-a52f-dfe29e5afb86" CvTextArea="1035, 381, 43, 22" CvTextArgument="Ship" CvType="Text" DesignTimeRectangle="1037, 376, 41, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='text-truncate' tag='SPAN' type='' aaname='Ship' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Ship' /&gt;" Guid="ca463e67-6643-4513-9d66-17e3cd89af58" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Ship Manually(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_29" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="cbbd41d7-e1f5-4b09-bcfa-600a3829f8ba" ContentHash="jtf_U1DK5EaSbUAnxMLo7A" CvTextArea="1014, 444, 131, 22" CvTextArgument="Ship Manually" CvType="Text" DesignTimeRectangle="1001, 428, 171, 52" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="579d1e60-dd59-4686-a621-113f81d9ca6c" InformativeScreenshot="3624d28dbc5d20d3e0aaec504127a67a.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/vbQYEcxfKEGOaHnqecXJMg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,171.33333333333334" sap2010:WorkflowViewState.IdRef="NMouseScroll_2" InteractionMode="HardwareEvents" MovementUnits="2" Version="V5" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_30" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="bfc5ac0e-9128-4c82-81eb-5ea9b9fb183b" ContentHash="AD-1V-PyTEmDOQIEs0oF2Q" CvElementArea="908, 1015, 81, 52" CvTextArea="924, 1031, 48, 18" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="911, 1017, 76, 48" ElementType="Button" Guid="c3f4a3e0-5c05-42a2-a0dd-c6c2355b71f9" InformativeScreenshot="f7a5244b36e142f7ab31e3fa3d67b810.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/rquqVfDJ8U2iavoS7BtlNA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ship Manually | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="bfc5ac0e-9128-4c82-81eb-5ea9b9fb183b" CvTextArea="908, 300, 187, 30" CvTextArgument="New Shipment" CvType="Text" DesignTimeRectangle="908, 291, 186, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='text-muted font-xlarge' aaname='New Shipment' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New Shipment' /&gt;" Guid="9dfb9954-875c-42b6-96fb-f2fadf392887" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,171.33333333333334" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InteractionMode="HardwareEvents" MovementUnits="2" Version="V5" />
+            <uix:NGetText DisplayName="Get Text 'Shipment Order# SHP-000…(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,191.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_5" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" TextString="[varShipmentID]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="d1faa6bb-43be-4679-9c60-0160b811e4bd" ContentHash="OghGk2itY0i5Bb8tGXh5VA" CvType="AnyWordGroup" DesignTimeRectangle="1477, 718, 280, 27" FullSelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' /&gt;&lt;webctrl parentid='tmp_entity_number' shadowhostid='template-html-shadow-host' tag='B' /&gt;" Guid="06d11cb4-954a-4c51-bfda-9c7a420cee35" InformativeScreenshot="b1a25914b9e0d5e9ce5e0dc91349c0c2.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/aZYV1omF7EyznTg-xmUN9g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <Assign sap:VirtualizedContainerService.HintSize="513.3333333333334,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[varShipmentID]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[System.Text.RegularExpressions.Regex.Match(varShipmentID, "(SHP-\d+)").Groups(1).ToString]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="513.3333333333334,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;ShipmentID:  &quot; + varShipmentID]" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'SHP-00005'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_32" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="6d278cd8-e30f-4efb-8ac6-11853bee7cdd" ContentHash="scvLahqvNEeXi9l0FzKgdA" CvElementArea="908, 293, 58, 54" CvType="Button" DesignTimeRectangle="911, 297, 52, 48" FuzzySelectorArgument="&lt;webctrl id='ember326' tag='A' type='' class='ember-view btn btn-secondary' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="584dc813-6ee8-4f26-8d46-29628740eb21" InformativeScreenshot="1fdae20bec8f73c42bfb5fbc521bd775.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/YS_v1CR4VEGVhXRkeAvMIg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="6d278cd8-e30f-4efb-8ac6-11853bee7cdd" CvTextArea="362, 299, 187, 22" CvTextArgument="All Sales Orders" CvType="Text" DesignTimeRectangle="365, 292, 184, 39" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='All Sales Orders' tag='SPAN' type='' class='filter-title over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='All Sales Orders' /&gt;" Guid="06e109a2-2c30-4d8f-aa15-57ededb77557" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Convert to Invoice(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_33" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="6810895c-f5f7-4452-8fda-600080008a0a" ContentHash="EGtmk5cM8UWn8TeYKTtxPQ" CvTextArea="1344, 381, 171, 19" CvTextArgument="Convert to Invoice" CvType="Text" DesignTimeRectangle="1303, 370, 223, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname=' Convert to Invoice ' tag='BUTTON' type='button' /&gt;" Guid="0a3a4e36-13ae-41d5-8948-ba83e0e07b15" InformativeScreenshot="2f5573d76f5a7089b7d5374e70c549bd.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/0go6l-pUy0uAS1SoXXxLUg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SO-00004 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="6810895c-f5f7-4452-8fda-600080008a0a" CvTextArea="1344, 381, 171, 19" CvTextArgument="Convert to Invoice" CvType="Text" DesignTimeRectangle="1346, 376, 169, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Convert to Invoice' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Convert to Invoice' /&gt;" Guid="d0323aed-1c1b-436b-8ee4-9414b747e9fd" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save and Send'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="86d9175a-d9f4-4a57-aaac-7bd326b159f7" ContentHash="svMyyPv75EClX0H0ZGy5aw" CvElementArea="530, 1060, 206, 51" CvType="Button" DesignTimeRectangle="701, 1061, 34, 48" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-label='Show dropdown menu' isleaf='1' tag='BUTTON' type='button' /&gt;" Guid="bf78eaa2-57aa-4b5e-9960-968dbb7fa190" InformativeScreenshot="4e1dc2dcc337af7e20fd342e26ce2dd0.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/4-1fl3kHFUOYTb4XL0EpnQ" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save and Send Later(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_34" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="4129911e-400c-447c-96f4-b091ee407a32" ContentHash="_lQFnCk3SkOfiK9RPv5bzA" CvTextArea="585, 1016, 193, 18" CvTextArgument="Save and Send Later" CvType="Text" DesignTimeRectangle="540, 1000, 253, 52" ElementType="Button" Guid="01f0bbff-687a-45e5-90f8-4a8b0c3c0f02" InformativeScreenshot="48a9230ab7502b9bc382966d0d822d66.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/b6CDwTj6xkKZcz-FA9EO4A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="4129911e-400c-447c-96f4-b091ee407a32" CvTextArea="426, 297, 192, 30" CvTextArgument="New Invoice" CvType="Text" DesignTimeRectangle="371, 294, 262, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='scroll-container' tag='H3' type='' class='pe-3' aaname='  New Invoice ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New Invoice' /&gt;" Guid="daf8ef2b-6de8-49a2-bb39-15c53777d86f" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,171.33333333333334" sap2010:WorkflowViewState.IdRef="NMouseScroll_4" InteractionMode="HardwareEvents" MovementUnits="1" Version="V5" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Cancel(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_35" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="471e0944-3e17-40e5-b4de-0274f499c589" ContentHash="9Qj-0NJleUyLClNcjeAvxg" CvElementArea="1038, 816, 102, 53" CvTextArea="1056, 833, 66, 18" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="1043, 818, 95, 48" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='ember622' tag='A' type='' class='ember-view btn btn-secondary' aaname='Cancel' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Cancel' /&gt;" Guid="28845c2d-a023-4079-af93-b445a297d504" InformativeScreenshot="8c593d47828fcb9445c4d3c9b69a9664.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/m-d7Y1oZb0KEMhsJJc6n2w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="471e0944-3e17-40e5-b4de-0274f499c589" CvElementArea="552, 297, 28, 28" CvType="ArrowButton" DesignTimeRectangle="560, 306, 15, 10" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button&amp;gt;svg&amp;gt;path' parentid='Layer_1' tag='path' /&gt;" Guid="b33417d8-f2ce-4d2b-ab1c-6cf4089f1691" SearchSteps="Selector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NGetText DisplayName="Get Text '# INV-000009'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,191.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_6" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" TextString="[varInvoiceID]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="bdb7365f-8570-444b-a53e-7b7539ff12ad" ContentHash="OQfJYlNt6kGqAqn9dIwF8A" CvType="AnyWordGroup" DesignTimeRectangle="1627, 908, 129, 27" FullSelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' tag='TABLE' /&gt;&lt;webctrl parentid='tmp_entity_number' shadowhostid='template-html-shadow-host' tableRow='1' tag='B' /&gt;" Guid="39bd9e0a-0bc8-4f7a-8b5a-6f64ca00afa9" InformativeScreenshot="4954016461a1ce77d083e3df25704460.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/EAruKbToh0GrINRPmSQFQg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='INV-000009 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <Assign sap:VirtualizedContainerService.HintSize="513.3333333333334,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_2">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[varInvoiceID]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[varInvoiceID.Split({" "}, StringSplitOptions.None)(1).Trim]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <uix:NGetText DisplayName="Get Text 'Invoice Date'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,191.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" TextString="[varInvoiceDate]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="043ca306-cc0d-4dcb-be78-b7f281f3e8b0" ContentHash="wAUIgtZdr0ajyd2tOLTH3w" CvType="AnyWordGroup" DesignTimeRectangle="1659, 872, 95, 24" ElementType="Text" FullSelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' tableRow='1' tag='TABLE' /&gt;&lt;webctrl id='tmp_entity_date' shadowhostid='template-html-shadow-host' tableRow='1' tag='SPAN' /&gt;" Guid="e3772f4c-a246-41b4-a818-51984f5c1a44" InformativeScreenshot="7919834f26a5eeb92cf3e1536538fe4f.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/8dgRu44i0Emo-KYe35U3Rw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='INV-000003 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="043ca306-cc0d-4dcb-be78-b7f281f3e8b0" CvTextArea="1461, 875, 128, 19" CvTextArgument="Invoice Date :" CvType="Text" DesignTimeRectangle="1464, 870, 125, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='template-html-shadow-host' tag='DIV' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' tag='TABLE' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' /&gt;&lt;webctrl shadowhostid='template-html-shadow-host' type='' tag='SPAN' class='pcs-label' aaname='Invoice Date :' matching:shadowhostid='fuzzy' fuzzylevel:shadowhostid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Invoice Date :' /&gt;" Guid="e80a253d-eef2-4e61-8758-14d5b3bdd770" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="513.3333333333334,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_3" Text="[&quot;InvoiceID: &quot; + varInvoiceID+ vbNewLine +&#xD;&#xA;&quot;InvoiceDate: &quot; + varInvoiceDate]" />
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_DetailOut]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="513.3333333333334,995.3333333333334" sap2010:WorkflowViewState.IdRef="ForEachRow_3">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="511.3333333333333,811.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="sd:DataRow" Name="dr_NewRecord" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign sap:VirtualizedContainerService.HintSize="477.3333333333333,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_6">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="sd:DataRow">[dr_NewRecord]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="sd:DataRow">[dt_DetailOut.NewRow()]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="477.3333333333333,272" sap2010:WorkflowViewState.IdRef="MultipleAssign_3">
+                      <ui:MultipleAssign.AssignOperations>
+                        <scg:List x:TypeArguments="ui:AssignOperation" Capacity="8">
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_12">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:Object">[dr_NewRecord("Package ID")]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:Object">[varPackageID]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_13">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:Object">[dr_NewRecord("Package Date")]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:Object">[varPackageDate]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_11">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:Object">[dr_NewRecord("Shipment ID")]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:Object">[varShipmentID]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_7">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:Object">[dr_NewRecord("Invoice ID")]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:Object">[varInvoiceID]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_8">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:Object">[dr_NewRecord("Invoice Date")]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:Object">[varInvoiceDate]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                        </scg:List>
+                      </ui:MultipleAssign.AssignOperations>
+                    </ui:MultipleAssign>
+                    <ui:AddDataRow ArrayRow="{x:Null}" DataRow="[dr_NewRecord]" DataTable="[dt_DetailOut]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="477.3333333333333,223.33333333333334" sap2010:WorkflowViewState.IdRef="AddDataRow_2" />
+                    <ui:WriteRange StartingCell="{x:Null}" WorkbookPathResource="{x:Null}" DataTable="[dt_DetailOut]" DisplayName="Write Range Workbook" sap:VirtualizedContainerService.HintSize="477.3333333333333,138.66666666666666" sap2010:WorkflowViewState.IdRef="WriteRange_3" SheetName="Detail" WorkbookPath="RPA_Project.xlsx" />
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+            </ui:ForEachRow>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Sales Orders'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_36" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="9c0a2ed1-f9eb-4bbb-af32-b3ab489148bc" ContentHash="-ts_1ZtZ60qlF4qS_-yxHw" CvTextArea="96, 645, 217, 19" CvTextArgument="Sales Orders +" CvType="Text" DesignTimeRectangle="26, 633, 300, 45" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='                                                       Sales Orders                                                  ' tag='A' /&gt;" Guid="362aee10-5d58-4867-9c8d-f48f9ee60012" InformativeScreenshot="3c790e6d987facee1493cb1b8a5cb8f6.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/L5zd8hTKw0OgDxhwKw9DXA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'New'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513.3333333333334,220" sap2010:WorkflowViewState.IdRef="NClick_37" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52839b62-b101-41f0-a4a0-164a2e6bd55e" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="9c0a2ed1-f9eb-4bbb-af32-b3ab489148bc" ContentHash="EhqY1w7vtEKzfarMzxNAWA" CvElementArea="1678, 365, 107, 54" CvType="Button" DesignTimeRectangle="1681, 367, 102, 48" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname=' New' tag='BUTTON' type='' class='btn btn-primary d-flex align-items-center ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='New' /&gt;" Guid="084543e4-c30b-4779-b5b1-04e5caa7635c" InformativeScreenshot="87155454f9262327a706f7b1a2a0f313.png" Reference="IPm4MEaXxEK49U7Kl_c6oQ/h1a2rMlWg0WfnTdX3HBMdg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='ZInventoryRef' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="9c0a2ed1-f9eb-4bbb-af32-b3ab489148bc" CvElementArea="1678, 365, 107, 54" CvTextArea="1724, 380, 45, 19" CvTextArgument="New" CvType="Button" DesignTimeRectangle="1725, 375, 42, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='ms-2' tag='SPAN' type='' aaname='New' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New' /&gt;" Guid="4209b0ec-2996-438f-b761-c444ca380371" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-11, -11, 1942, 1150" BrowserType="Chrome" ContentHash="oo6SpMIm4k2Yj7As_KBTPw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAKtSURBVDhPdZNZbA5RFMc9WCI8eBIvQuLRk3gV4kWCkBBLbCmpttoqTVNbLbGlaGpfGkstRZHWUkuURC2xluCrqFiaoNXlm5lvmZlvmbkz9yczfM0Qztu9Oed3/ud/7u2DlMdkImFIIVqBImBAn/8E0Bfo98elTKX0+J59xHbswunoMIAZv5MHAyOAcUAWUI6UdUhZD8ztBeG61+2PHy2tpBT9eDXAbWC/tO3HrqZ9tT99MlMPH0nzfC2xnRXEDxzC6eyKA9MzsoYA+xJXrxEp24C0LJm4eYvI2jLUvAKU7Fy0FcVEt5VjnK5BKyrGqD7lNarqHcOTnW5+KdSC5Vhv3hJemIV58RJWqAWn8weu3oNMdXtFJK42EFm/ESlEEzAoAxgjvn3TlJw8Uk33UZbm4XR0QroL8X4LdvNSxOtisMNYr16j5hfiRqOfgZEZwDBX1z+oRStJNt5BLSzyE3FiuD9u4CpPkYnvgPSMRsnOQbS1RYEJGcAAXLcxumUrZu0FIhs24Xnyr5Cm6TdIP3kqgNygDwf1E9XEd+9FP3yE+P6Df9f+CimJbi8nca3BO1UGAYXJO3eJrF6LWX/Z3wLCaxKotW3cSIT0s+eI7+3eVXkQMMlqeZdWlxWQutfkG2mFQqRfNGPWXSa+Zy/aqjWoefkoS7IxztSA44SCgNFOV3c4vGCR/x56Zs1BWZyNZ2x081b0o8f8FabuP0A/XIWam4+r66kgYLz40mb0zJxNZN16wnPnY9bV+1sxzp4jVlGJVrraV6DmLvNhSPkkCJhqtbyzwouyfIO6p0wjPG8BWnGJb5px+ow3mrRbW5OOonTgOFeAsUHAcJlMvjWqT/ry9KqjiPb2mDTNkPdfPMeBHGAiMAoY2FscgEyWQrS4cd1GiBAwCxgK9P87NxM/AcJOzMGxkaasAAAAAElFTkSuQmCC" InformativeScreenshot="c265696043cc9d0143d4fc3aa56f07a9.jpg" Reference="IPm4MEaXxEK49U7Kl_c6oQ/2NTpP9EAy0-pjl9-RpB9Og" Selector="&lt;html app='chrome.exe' title='SO-73103200000001 | Sales Orders | Zoho Inventory' /&gt;" Url="https://inventory.zoho.com/app/900689348#/salesorders/7239738000000108546" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

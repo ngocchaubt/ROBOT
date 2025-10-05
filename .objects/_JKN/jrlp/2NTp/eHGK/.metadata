@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ship(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "eHGKVV57q0GSYaFe3WNyag",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/eHGKVV57q0GSYaFe3WNyag",
+  "ParentRef": "IPm4MEaXxEK49U7Kl_c6oQ/2NTpP9EAy0-pjl9-RpB9Og",
+  "Created": "2025-10-05T04:00:55.0622322Z",
+  "Updated": "2025-10-05T04:00:55.0622322Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

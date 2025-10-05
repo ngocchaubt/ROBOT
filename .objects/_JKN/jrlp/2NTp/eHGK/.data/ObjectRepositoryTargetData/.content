@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6o0alw9xrkmjXfODUUviDw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="fdb41c6c-2e01-49a6-a52f-dfe29e5afb86" CvTextArea="1035, 381, 43, 22" CvTextArgument="Ship" CvType="Text" DesignTimeRectangle="994, 370, 127, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Ship ' tag='BUTTON' type='button' /&gt;" Guid="71f1e724-e1f5-42a2-8972-ee3d10a8b8a4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fdb41c6c-2e01-49a6-a52f-dfe29e5afb86" CvTextArea="1035, 381, 43, 22" CvTextArgument="Ship" CvType="Text" DesignTimeRectangle="1037, 376, 41, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='text-truncate' tag='SPAN' type='' aaname='Ship' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Ship' /&gt;" Guid="ca463e67-6643-4513-9d66-17e3cd89af58" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ac39231fcad40ed767ddc14a145b6a24.png" xmlns="">0AifR0XyPTUSArRWLomNKCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

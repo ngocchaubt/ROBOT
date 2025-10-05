@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Convert to Invoice(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "0go6l-pUy0uAS1SoXXxLUg",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/0go6l-pUy0uAS1SoXXxLUg",
+  "ParentRef": "IPm4MEaXxEK49U7Kl_c6oQ/2NTpP9EAy0-pjl9-RpB9Og",
+  "Created": "2025-10-05T04:14:38.6340287Z",
+  "Updated": "2025-10-05T04:14:38.6340287Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

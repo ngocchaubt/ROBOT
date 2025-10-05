@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Save and Send Later(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "b6CDwTj6xkKZcz-FA9EO4A",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/b6CDwTj6xkKZcz-FA9EO4A",
+  "ParentRef": "IPm4MEaXxEK49U7Kl_c6oQ/2NTpP9EAy0-pjl9-RpB9Og",
+  "Created": "2025-10-05T04:18:25.6004929Z",
+  "Updated": "2025-10-05T04:18:25.6004929Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

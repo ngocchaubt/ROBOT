@@ -1,0 +1,13 @@
+﻿{
+  "Name": "InvoiceExtract - UiPath Studio",
+  "Type": "Screen",
+  "Id": "kXUvqipbdk662Obgl3gWvQ",
+  "Reference": "IPm4MEaXxEK49U7Kl_c6oQ/kXUvqipbdk662Obgl3gWvQ",
+  "ParentRef": "IPm4MEaXxEK49U7Kl_c6oQ/2JcUqCHopUO8YADaY8CnZw",
+  "Created": "2025-10-04T07:45:24.9479598Z",
+  "Updated": "2025-10-04T07:45:24.9479598Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
